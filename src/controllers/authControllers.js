@@ -69,7 +69,7 @@ const login = async (req, res) => {
      });
 };
 
-const logout = async (req, res) => {
+const logout = async (_req, res) => {
   res.cookie("jwt", "", {
     httpOnly: true, 
     expires: new Date(0),
